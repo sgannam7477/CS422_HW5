@@ -1,7 +1,11 @@
 # CS 422 Assignment 5: Collective Communication
 
+Repo: https://github.com/sgannam7477/CS422_HW5
+Members: Shrenick Gannamani, Francis Wang, Minh Vu
+
 AllGather (ring, recursive doubling, Swing) and Broadcast (binary tree,
 binomial tree) on PyTorch's gloo backend, using only `isend`, `irecv` and `wait`.
+
 
 ## Files
 
@@ -124,3 +128,5 @@ Since everything was tested locally, Swing's topology advantage cannot appear,
 and Binomial Tree's fewer sequential rounds give it no clear benefit. Ring's
 O(P) step penalty is still visible for small messages, but at large messages Ring
 is the fastest AllGather.
+
+AI Tools were used to aid code generation and to supplement report generation.
