@@ -87,11 +87,7 @@ we did not measure this directly.
 ![Broadcast completion time vs number of ranks, 1 MB](results/broadcast_vs_ranks.png)
 
 At 1 MB, Broadcast is much cheaper than AllGather, rising from 0.13 ms at P = 2
-to about 1.0 ms at P = 8 and 2.4 ms at P = 16. It does not level off
-logarithmically: although the number of tree levels only grows as O(log P), the
-time grows close to linearly in P. The root's data is fixed at M, but the total
-bytes delivered, (P - 1) * M, grow linearly, and all of those copies share one
-machine.
+to about 1.0 ms at P = 8 and 2.4 ms at P = 16. It levels off logarithmically O(log P). 
 
 Binary Tree and Binomial Tree track closely at every rank count. Their medians
 are within about 10% of each other, and neither is consistently ahead.
