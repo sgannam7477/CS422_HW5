@@ -1,6 +1,7 @@
 # CS 422 Assignment 5: Collective Communication
 
 Repo: https://github.com/sgannam7477/CS422_HW5
+
 Members: Shrenick Gannamani, Francis Wang, Minh Vu
 
 AllGather (ring, recursive doubling, Swing) and Broadcast (binary tree,
